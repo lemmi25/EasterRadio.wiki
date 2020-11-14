@@ -108,6 +108,17 @@ It works like the following:
 </p>
 
 
+
+### Display ST7789V to ESP32 
+
+Pins: 
+
+<p align="center"> 
+<img src="images/display_pins.png">
+</p>
+
+
+
 ### Important Links:
 
 https://github.com/cbm80amiga/Arduino_ST7789_Fast
