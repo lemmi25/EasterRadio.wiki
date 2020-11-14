@@ -117,6 +117,20 @@ Pins:
 <img src="images/display_pins.png">
 </p>
 
+**Ideas:**
+- Lets have a clock as a screen saver
+- Lets have a fancy boot screen (But not "mandelbrot!!")
+
+
+
+
+### Next Steps
+- Be able to somehow control display with toggle switch 
+- try display with actual ESP32 board
+- finalize schematics and order from "ChinaChinaChinaChina" (citated Trump)
+- always document all stuff and take photos
+- be nice with each other, and with the only remaining display.
+
 
 
 ### Important Links:
