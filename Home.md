@@ -139,6 +139,8 @@ https://github.com/cbm80amiga/Arduino_ST7789_Fast
 
 https://www.waveshare.com/wiki/2inch_LCD_Module
 
+https://github.com/Bodmer/TFT_eSPI
+
 
 Some random stuff to sort:
 
