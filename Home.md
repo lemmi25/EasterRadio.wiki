@@ -149,5 +149,13 @@ the AM/FM/SW    frequencies,    band,    Bass/Treble    andstereo/mono  informat
 while using a simple potentiometer at the front end for analog-tune."
 
  
+#Useful Links
+
+Amplifier
+=========
+
+PCM5102APWR I2S http://wiki.friendlyarm.com/wiki/images/d/d3/SCHEMATIC_NanoHat_PCM5102A.pdf
+5V Step Up http://www.farnell.com/datasheets/3118422.pdf 
+
 
 
