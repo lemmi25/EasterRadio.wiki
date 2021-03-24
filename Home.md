@@ -128,6 +128,10 @@ Pins:
 BOURNS PEC11R-4225F-S0024 Inkrementaler Drehgeber: http://www.farnell.com/datasheets/2360546.pdf
 
 
+<p align="center"> 
+<img src="images/Poti_Encoder.png">
+</p>
+
 ### Next Steps
 - Be able to somehow control display with toggle switch 
 - try display with actual ESP32 board
