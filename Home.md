@@ -93,7 +93,7 @@ This is how the communication is done:
 
 More on this: [Programming Guide](https://www.silabs.com/documents/public/application-notes/AN610.pdf)
 
-###Amplifier
+### Amplifier
 
 This is how the schematic looks like:
 
@@ -123,7 +123,9 @@ Pins:
 - Lets have a clock as a screen saver
 - Lets have a fancy boot screen (But not "mandelbrot!!")
 
+### Encoder 
 
+BOURNS PEC11R-4225F-S0024 Inkrementaler Drehgeber: http://www.farnell.com/datasheets/2360546.pdf
 
 
 ### Next Steps
