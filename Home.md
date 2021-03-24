@@ -155,6 +155,7 @@ Amplifier
 =========
 
 PCM5102APWR I2S http://wiki.friendlyarm.com/wiki/images/d/d3/SCHEMATIC_NanoHat_PCM5102A.pdf
+
 5V Step Up http://www.farnell.com/datasheets/3118422.pdf 
 
 
