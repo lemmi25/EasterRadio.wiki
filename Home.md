@@ -31,11 +31,13 @@ AM has poorer sound quality compared to FM, but is cheaper and can be transmitte
 
 ## Let's build this thing - finally!!
 
-We have divided this into 4 parts at the moment:
+We have divided this into 6 parts at the moment:
 * Board with Power Delivery
 * Board with ESP32
 * Board with Radio IC
-* Board with amplifiers
+* Board with amplifier and I2S
+* Board with Encoder
+* Mainboard
 
 
 ### Power Board
